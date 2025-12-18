@@ -1,0 +1,55 @@
+
+#head{
+    width:100% ;
+    height: 100%;
+}
+.pages{
+    height: 51px;
+    background-color:rgb(243, 185, 10);
+    position: sticky;
+    top: 0px;
+}
+
+.pages ul{
+    padding-top: 12px;
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    font-size: 17px;
+    margin-top: -4px;
+    
+}
+.pages ul a{
+    text-decoration: none;
+}
+ul li{
+    font-weight: bold;
+}
+#input{
+    border: 2px solid rgb(236, 207, 42);
+    width: 90%;
+    height: 45px;
+    border-radius: 30px;
+    margin-left: 50px;
+    margin-top: 35px;
+    padding-left: 20px;
+}
+ul li a:hover{
+    background-color: black;
+    color: rgb(214, 170, 25);
+}
+.boxes{
+    display: flex;
+    justify-content: space-around;
+}
+.box{
+    margin-top: 50px;
+    border: 2px solid black;
+    height: 380px;
+    width: 250px;
+}
+
+.niharib{
+    margin-top: 55px;
+
+}
